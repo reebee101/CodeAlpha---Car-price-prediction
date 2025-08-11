@@ -2,9 +2,11 @@
 📌 Overview
 
 This project predicts car prices using machine learning regression techniques.
+
 We perform data preprocessing, outlier handling, feature scaling, and train a model to estimate the price of a car based on various features.
 The model is evaluated using metrics such as Mean Absolute Error (MAE), Root Mean Squared Error (RMSE), and R² score.
 We also visualize the results to compare actual vs predicted prices.
+
 🗂 Features
 
     Data cleaning and preprocessing
